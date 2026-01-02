@@ -40,3 +40,6 @@ I modified my run script to add environment variables like it mentions at
 http://wiki.ros.org/docker/Tutorials/GUI
 I used "The simple way" section. I can't get it to work on osmocom p25 but,
 it works on the boatbod repo.
+
+### Changelog
+01-01-26 - Switched to ubuntu 24.04+python3.11, also checking out latest commit from gr310 branch in case breaking changes are introduced
